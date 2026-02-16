@@ -1,0 +1,20 @@
+@use "../abstracts/variables" as vars;
+@use "sass:map";
+
+.header {
+  padding: map.get(vars.$spacing-map, 2) 0;
+  background-color: vars.$primary800;
+  border-bottom: 4px solid vars.$primary600;
+}
+
+.container {
+  width: 90%;
+  margin: 0 auto;
+}
+
+.notification-icon {
+  display: flex;
+  align-items: center;
+  color: white;
+  gap: 1.5rem;
+}

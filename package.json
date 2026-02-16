@@ -1,0 +1,16 @@
+{
+  "name": "english-game",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "build:css": "sass src/scss/main.scss public/assets/css/style.css --style=compressed",
+    "watch:css": "sass --watch src/scss/main.scss:public/assets/css/style.css --style=compressed"
+  },
+  "dependencies": {
+    "sass": "^1.97.3"
+  }
+}

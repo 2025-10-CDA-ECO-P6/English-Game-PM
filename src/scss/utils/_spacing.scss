@@ -1,0 +1,38 @@
+@use "../abstracts/variables" as vars;
+@use "sass:map";
+
+@for $i from 1 through 8 {
+  /* Margin */
+  .m-#{$i} {
+    margin: map.get(vars.$spacing-map, $i);
+  }
+  .mt-#{$i} {
+    margin-top: map.get(vars.$spacing-map, $i);
+  }
+  .mb-#{$i} {
+    margin-bottom: map.get(vars.$spacing-map, $i);
+  }
+  .ml-#{$i} {
+    margin-left: map.get(vars.$spacing-map, $i);
+  }
+  .mr-#{$i} {
+    margin-right: map.get(vars.$spacing-map, $i);
+  }
+
+  /* Padding */
+  .p-#{$i} {
+    padding: map.get(vars.$spacing-map, $i);
+  }
+  .pt-#{$i} {
+    padding-top: map.get(vars.$spacing-map, $i);
+  }
+  .pb-#{$i} {
+    padding-bottom: map.get(vars.$spacing-map, $i);
+  }
+  .pl-#{$i} {
+    padding-left: map.get(vars.$spacing-map, $i);
+  }
+  .pr-#{$i} {
+    padding-right: map.get(vars.$spacing-map, $i);
+  }
+}

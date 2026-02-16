@@ -1,0 +1,50 @@
+@use "../abstracts/variables" as vars;
+@use "../abstracts/mixins" as *;
+@use "sass:map";
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: vars.$neutral0;
+
+  &__logo-img {
+    width: 45px;
+  }
+
+  &__list {
+    display: none;
+    list-style: none;
+  }
+
+  &__item {
+    cursor: pointer;
+    font-weight: 500;
+
+    &:hover {
+      opacity: 0.7;
+    }
+  }
+
+  &__actions {
+    display: flex;
+    align-items: center;
+    gap: map.get(vars.$spacing-map, 2) 0;
+  }
+
+  &__profile {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: vars.$neutral0;
+    border: none;
+    cursor: pointer;
+  }
+
+  @media (min-width: vars.$breakpoint-md) {
+    &__list {
+      display: flex;
+      gap: map.get(vars.$spacing-map, 4);
+    }
+  }
+}

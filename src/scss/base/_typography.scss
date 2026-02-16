@@ -1,0 +1,47 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+h1,
+h2,
+h3,
+h4,
+p,
+.s,
+.s-bold,
+.xs,
+.xs-bold,
+.link,
+.link-bold,
+.xs-link {
+  font-family: 'Inter', sans-serif;
+  letter-spacing: -0.02em;
+}
+
+h1 {
+  font-size: 48px;
+  font-weight: 800;
+  line-height: 57.6px;
+
+  @include respond(xl) {
+    font-size: 64px;
+    line-height: 76.8px;
+  }
+}
+
+h2 { font-size: 40px; font-weight: 800; }
+h3 { font-size: 32px; font-weight: 600; }
+h4 { font-size: 24px; font-weight: 600; }
+
+p { font-size: 20px; line-height: 28px; }
+
+.s { font-size: 16px; }
+.s-bold { font-size: 16px; font-weight: 600; }
+
+.xs { font-size: 14px; }
+.xs-bold { font-size: 14px; font-weight: 600; }
+
+.link,
+.link-bold,
+.xs-link {
+  text-decoration: underline;
+}

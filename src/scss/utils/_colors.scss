@@ -1,0 +1,25 @@
+@use "../abstracts/variables" as vars;
+
+$text-colors: (
+  primary100: vars.$primary100,
+  primary200: vars.$primary200,
+  primary300: vars.$primary300,
+  primary400: vars.$primary400,
+  primary500: vars.$primary500,
+  primary600: vars.$primary600,
+  primary700: vars.$primary700,
+  primary800: vars.$primary800,
+  primary900: vars.$primary900,
+  secondary100: vars.$secondary100,
+  secondary500: vars.$secondary500,
+  neutral0: vars.$neutral0,
+  neutral100: vars.$neutral100,
+  neutral200: vars.$neutral200,
+  neutral500: vars.$neutral500,
+  neutral900: vars.$neutral900
+);
+
+@each $name, $value in $text-colors {
+  .text-#{$name} { color: $value; }
+  .bg-#{$name} { background-color: $value; }
+}
