@@ -8,9 +8,13 @@
   "main": "index.js",
   "scripts": {
     "build:css": "sass src/scss/main.scss public/assets/css/style.css --style=compressed",
-    "watch:css": "sass --watch src/scss/main.scss:public/assets/css/style.css --style=compressed"
+    "watch:css": "sass --watch src/scss/main.scss:public/assets/css/style.css --style=compressed",
+    "deploy": "git subtree push --prefix public origin gh-pages"
   },
   "dependencies": {
     "sass": "^1.97.3"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
   }
 }
