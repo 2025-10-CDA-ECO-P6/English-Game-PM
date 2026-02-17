@@ -15,21 +15,19 @@
   &__list {
     display: none;
     list-style: none;
+    margin: 0;
+    padding: 0;
   }
 
   &__item {
-    cursor: pointer;
-    font-weight: 500;
-
-    &:hover {
-      opacity: 0.7;
-    }
+    display: flex;
+    align-items: center;
   }
 
   &__actions {
     display: flex;
     align-items: center;
-    gap: map.get(vars.$spacing-map, 2) 0;
+    gap: map.get(vars.$spacing-map, 2);
   }
 
   &__profile {
@@ -43,8 +41,15 @@
 
   @media (min-width: vars.$breakpoint-md) {
     &__list {
-      display: flex;
-      gap: map.get(vars.$spacing-map, 4);
+      display: flex; // inline-flex pas nécessaire, flex suffit
+      align-items: center;
+      gap: map.get(vars.$spacing-map, 0); // espace réduit mais visible
     }
+
+    &__item {
+      flex: 0 0 auto; // largeur minimale, pas d'étirement
+    }
+
+
   }
 }

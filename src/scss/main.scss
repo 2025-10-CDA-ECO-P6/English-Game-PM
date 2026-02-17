@@ -12,8 +12,12 @@
 @use "utils/colors";
 @use "utils/display";
 
-
 /* LAYOUT */
 @use "layout/header";
 @use "layout/navigation";
 
+/* COMPONENTS */
+
+@use "components/button";
+@use "components/card";
+@use "components/welcome-section";

@@ -13,7 +13,7 @@ p,
 .link,
 .link-bold,
 .xs-link {
-  font-family: 'Inter', sans-serif;
+  font-family: "Inter", sans-serif;
   letter-spacing: -0.02em;
 }
 
@@ -28,20 +28,53 @@ h1 {
   }
 }
 
-h2 { font-size: 40px; font-weight: 800; }
-h3 { font-size: 32px; font-weight: 600; }
-h4 { font-size: 24px; font-weight: 600; }
+h2 {
+  font-size: 40px;
+  font-weight: 800;
+}
+h3 {
+  font-size: 32px;
+  font-weight: 600;
+}
+h4 {
+  font-size: 24px;
+  font-weight: 600;
+}
 
-p { font-size: 20px; line-height: 28px; }
+p {
+  font-size: 20px;
+  line-height: 28px;
+}
 
-.s { font-size: 16px; }
-.s-bold { font-size: 16px; font-weight: 600; }
+.s {
+  font-size: 16px;
+}
+.s-bold {
+  font-size: 16px;
+  font-weight: 600;
+}
 
-.xs { font-size: 14px; }
-.xs-bold { font-size: 14px; font-weight: 600; }
+.xs {
+  font-size: 14px;
+}
+.xs-bold {
+  font-size: 14px;
+  font-weight: 600;
+}
 
 .link,
 .link-bold,
 .xs-link {
   text-decoration: underline;
 }
+
+.text-center { text-align: center; }
+.text-left   { text-align: left; }
+.text-right  { text-align: right; }
+
+.bold   { font-weight: 600; }
+.bolder { font-weight: 800; }
+.italic { font-style: italic; }
+
+.text-primary   { color: $primary500; }
+.text-secondary { color: $secondary500; }

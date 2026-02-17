@@ -1,0 +1,23 @@
+@use "../abstracts/variables" as *;
+
+.container {
+  width: 90%;
+  margin: 0 auto;
+  max-width: 1440px;
+}
+
+.bg-primary     { background-color: $primary500; }
+.bg-secondary   { background-color: $secondary500; }
+
+
+@media (min-width: $breakpoint-md) {
+  .container {
+    width: 80%;
+  }
+}
+
+@media (min-width: $breakpoint-xl) {
+  .container {
+    width: 70%;
+  }
+}

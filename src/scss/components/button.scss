@@ -1,0 +1,22 @@
+@use "../abstracts/variables" as vars;
+@use "sass:map";
+
+.btn-white {
+  display: inline-block;
+  padding: map.get(vars.$spacing-map, 2) map.get(vars.$spacing-map, 3);
+  background-color: white;
+  color: black;
+  border: none;
+  border-radius: 50px;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  max-width: 15rem;
+
+  &:hover {
+    background-color: vars.$primary700;
+  }
+}

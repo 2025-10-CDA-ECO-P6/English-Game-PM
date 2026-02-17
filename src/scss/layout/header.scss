@@ -18,3 +18,54 @@
   color: white;
   gap: 1.5rem;
 }
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: map.get(vars.$spacing-map, 1);
+
+  padding: map.get(vars.$spacing-map, 1) map.get(vars.$spacing-map, 2);
+
+  border-radius: 8px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+
+  font-size: 14px;
+  font-weight: 500;
+  color: vars.$neutral0;
+
+  transition:
+    background-color 0.2s ease,
+    transform 0.15s ease;
+
+  &:hover {
+    background-color: vars.$primary700;
+  }
+
+  &:active {
+    transform: translateY(1px);
+  }
+
+  &__icon,
+  &__arrow {
+    width: 16px;
+    height: 16px;
+    fill: vars.$neutral0;
+    flex-shrink: 0;
+  }
+
+  &__arrow {
+    width: 12px;
+    opacity: 0.8;
+    transition: transform 0.2s ease;
+  }
+
+  &:hover &__arrow {
+    transform: translateY(2px);
+  }
+
+  &__label {
+    white-space: nowrap;
+  }
+}
