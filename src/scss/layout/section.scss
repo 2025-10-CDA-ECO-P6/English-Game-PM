@@ -1,0 +1,23 @@
+@use "../abstracts/variables" as vars;
+@use "../abstracts/mixins" as *;
+@use "sass:map";
+
+.section {
+  width: 100%;
+  box-sizing: border-box;
+
+  &__inner {
+    max-width: 1440px;
+    margin: 0 auto;
+  }
+
+  &--bg-primary {
+    @include section(vars.$primary950, 10, 6, 16px, 20px);
+  }
+  &--bg-secondary {
+    @include section(vars.$secondary500, 10, 6, 16px, 20px);
+  }
+  &--bg-white {
+    @include section(vars.$neutral0, 10, 6, 16px, 20px);
+  }
+}

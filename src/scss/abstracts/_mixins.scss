@@ -1,4 +1,5 @@
-@use "variables" as *;
+@use "variables" as vars;
+@use "sass:map";
 
 @mixin center($direction: column) {
   display: flex;
@@ -9,10 +10,29 @@
 
 @mixin respond($breakpoint) {
   @if $breakpoint == md {
-    @media (max-width: $breakpoint-md) { @content; }
+    @media (max-width: vars.$breakpoint-md) {
+      @content;
+    }
   }
 
   @if $breakpoint == xl {
-    @media (min-width: $breakpoint-xl) { @content; }
+    @media (min-width: vars.$breakpoint-xl) {
+      @content;
+    }
   }
+}
+
+@mixin section(
+  $bg-color: vars.$neutral0,
+  $padding-vertical: 8,
+  $padding-horizontal: 6,
+  $radius-top: 16px,
+  $overlap: 0
+) {
+  background-color: $bg-color;
+  padding: map.get(vars.$spacing-map, $padding-vertical) map.get(vars.$spacing-map, $padding-horizontal);
+  border-top-left-radius: $radius-top;
+  border-top-right-radius: $radius-top;
+
+  margin-top: -$overlap;
 }
